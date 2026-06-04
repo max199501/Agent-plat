@@ -1,0 +1,6 @@
+{
+  "name": "analyzeConversation",
+  "version": "1.0.0",
+  "description": "分析对话内容，提取概念、观点、关系",
+  "main": "index.js"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "summarizeMessages",
+  "version": "1.0.0",
+  "description": "摘要压缩消息历史",
+  "main": "index.js"
+}

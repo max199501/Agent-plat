@@ -1,0 +1,6 @@
+{
+  "name": "searchAchievements",
+  "version": "1.0.0",
+  "description": "搜索成果",
+  "main": "index.js"
+}

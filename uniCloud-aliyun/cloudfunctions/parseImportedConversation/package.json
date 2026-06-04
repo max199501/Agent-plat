@@ -1,0 +1,6 @@
+{
+  "name": "parseImportedConversation",
+  "version": "1.0.0",
+  "description": "解析导入的对话文本",
+  "main": "index.js"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "updateAgent",
+  "version": "1.0.0",
+  "description": "更新智能体信息",
+  "main": "index.js"
+}

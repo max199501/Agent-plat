@@ -1,0 +1,6 @@
+{
+  "name": "saveImportedConversation",
+  "version": "1.0.0",
+  "description": "保存导入的对话",
+  "main": "index.js"
+}

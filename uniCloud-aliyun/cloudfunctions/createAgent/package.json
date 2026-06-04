@@ -1,0 +1,6 @@
+{
+  "name": "createAgent",
+  "version": "1.0.0",
+  "description": "创建新智能体",
+  "main": "index.js"
+}

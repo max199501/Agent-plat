@@ -1,0 +1,6 @@
+{
+  "name": "chat",
+  "version": "1.0.0",
+  "description": "核心对话函数，调用DeepSeek API",
+  "main": "index.js"
+}

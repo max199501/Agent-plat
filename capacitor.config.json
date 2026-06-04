@@ -1,0 +1,5 @@
+{
+  "appId": "com.aiagent.platform",
+  "appName": "AI-Agent",
+  "webDir": "dist/build/app"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "exportAchievements",
+  "version": "1.0.0",
+  "description": "批量导出成果",
+  "main": "index.js"
+}

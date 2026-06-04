@@ -1,0 +1,6 @@
+{
+  "name": "getMissingHints",
+  "version": "1.0.0",
+  "description": "获取需要进行中的论证提示",
+  "main": "index.js"
+}

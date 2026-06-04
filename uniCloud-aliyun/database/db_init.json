@@ -1,0 +1,215 @@
+{
+  "collection": [
+    {
+      "collectionName": "agents",
+      "description": "智能体集合",
+      "permission": {
+        "read": "doc.userId == auth.uid",
+        "create": "auth.uid != null",
+        "update": "doc.userId == auth.uid",
+        "delete": "doc.userId == auth.uid"
+      },
+      "index": [
+        {
+          "name": "userId_createdAt",
+          "unique": false,
+          "field": {
+            "userId": "asc",
+            "createdAt": "desc"
+          }
+        }
+      ]
+    },
+    {
+      "collectionName": "conversations",
+      "description": "对话集合",
+      "permission": {
+        "read": "doc.userId == auth.uid",
+        "create": "auth.uid != null",
+        "update": "doc.userId == auth.uid",
+        "delete": "doc.userId == auth.uid"
+      },
+      "index": [
+        {
+          "name": "userId_createdAt",
+          "unique": false,
+          "field": {
+            "userId": "asc",
+            "createdAt": "desc"
+          }
+        },
+        {
+          "name": "agentId",
+          "unique": false,
+          "field": {
+            "agentId": "asc"
+          }
+        }
+      ]
+    },
+    {
+      "collectionName": "messages",
+      "description": "消息集合",
+      "permission": {
+        "read": "true",
+        "create": "auth.uid != null",
+        "update": "auth.uid != null",
+        "delete": "auth.uid != null"
+      },
+      "index": [
+        {
+          "name": "conversationId_createdAt",
+          "unique": false,
+          "field": {
+            "conversationId": "asc",
+            "createdAt": "asc"
+          }
+        }
+      ]
+    },
+    {
+      "collectionName": "achievements",
+      "description": "成果集合",
+      "permission": {
+        "read": "doc.userId == auth.uid",
+        "create": "auth.uid != null",
+        "update": "doc.userId == auth.uid",
+        "delete": "doc.userId == auth.uid"
+      },
+      "index": [
+        {
+          "name": "userId_createdAt",
+          "unique": false,
+          "field": {
+            "userId": "asc",
+            "createdAt": "desc"
+          }
+        },
+        {
+          "name": "content_text_index",
+          "unique": false,
+          "field": {
+            "content": "text",
+            "title": "text",
+            "summary": "text"
+          }
+        }
+      ]
+    },
+    {
+      "collectionName": "userProfile",
+      "description": "用户配置集合",
+      "permission": {
+        "read": "doc.userId == auth.uid",
+        "create": "auth.uid != null",
+        "update": "doc.userId == auth.uid",
+        "delete": "doc.userId == auth.uid"
+      },
+      "index": [
+        {
+          "name": "userId",
+          "unique": true,
+          "field": {
+            "userId": "asc"
+          }
+        }
+      ]
+    },
+    {
+      "collectionName": "concepts",
+      "description": "概念集合（知识图谱）",
+      "permission": {
+        "read": "doc.userId == auth.uid",
+        "create": "auth.uid != null",
+        "update": "doc.userId == auth.uid",
+        "delete": "doc.userId == auth.uid"
+      },
+      "index": [
+        {
+          "name": "userId_name",
+          "unique": true,
+          "field": {
+            "userId": "asc",
+            "name": "asc"
+          }
+        }
+      ]
+    },
+    {
+      "collectionName": "opinions",
+      "description": "观点集合",
+      "permission": {
+        "read": "doc.userId == auth.uid",
+        "create": "auth.uid != null",
+        "update": "doc.userId == auth.uid",
+        "delete": "doc.userId == auth.uid"
+      },
+      "index": [
+        {
+          "name": "userId_conceptId",
+          "unique": false,
+          "field": {
+            "userId": "asc",
+            "conceptId": "asc"
+          }
+        },
+        {
+          "name": "userId_createdAt",
+          "unique": false,
+          "field": {
+            "userId": "asc",
+            "createdAt": "desc"
+          }
+        }
+      ]
+    },
+    {
+      "collectionName": "relations",
+      "description": "概念关系集合",
+      "permission": {
+        "read": "doc.userId == auth.uid",
+        "create": "auth.uid != null",
+        "update": "doc.userId == auth.uid",
+        "delete": "doc.userId == auth.uid"
+      },
+      "index": [
+        {
+          "name": "userId_fromConceptId",
+          "unique": false,
+          "field": {
+            "userId": "asc",
+            "fromConceptId": "asc"
+          }
+        }
+      ]
+    },
+    {
+      "collectionName": "usageStats",
+      "description": "API使用统计",
+      "permission": {
+        "read": "doc.userId == auth.uid",
+        "create": "auth.uid != null",
+        "update": "doc.userId == auth.uid",
+        "delete": "doc.userId == auth.uid"
+      },
+      "index": [
+        {
+          "name": "userId_createdAt",
+          "unique": false,
+          "field": {
+            "userId": "asc",
+            "createdAt": "desc"
+          }
+        },
+        {
+          "name": "module_createdAt",
+          "unique": false,
+          "field": {
+            "module": "asc",
+            "createdAt": "asc"
+          }
+        }
+      ]
+    }
+  ]
+}

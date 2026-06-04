@@ -1,0 +1,6 @@
+{
+  "name": "getAgents",
+  "version": "1.0.0",
+  "description": "获取用户智能体列表",
+  "main": "index.js"
+}

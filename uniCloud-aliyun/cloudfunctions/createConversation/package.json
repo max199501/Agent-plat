@@ -1,0 +1,6 @@
+{
+  "name": "createConversation",
+  "version": "1.0.0",
+  "description": "创建新对话",
+  "main": "index.js"
+}

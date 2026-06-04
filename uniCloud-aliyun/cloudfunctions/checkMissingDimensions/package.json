@@ -1,0 +1,6 @@
+{
+  "name": "checkMissingDimensions",
+  "version": "1.0.0",
+  "description": "检查论证中缺失的维度",
+  "main": "index.js"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "checkContradictions",
+  "version": "1.0.0",
+  "description": "检测用户观点矛盾",
+  "main": "index.js"
+}

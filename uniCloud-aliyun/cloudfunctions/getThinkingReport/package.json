@@ -1,0 +1,6 @@
+{
+  "name": "getThinkingReport",
+  "version": "1.0.0",
+  "description": "生成思想演化报告",
+  "main": "index.js"
+}

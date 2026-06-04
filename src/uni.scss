@@ -1,0 +1,68 @@
+/* 主题色 */
+$uni-color-primary: #4A90D9;
+$uni-color-primary-light: #6BA5E7;
+$uni-color-primary-dark: #357ABD;
+$uni-color-primary-bg: #f0f7ff;
+
+/* 辅助色 */
+$uni-color-success: #52c41a;
+$uni-color-warning: #faad14;
+$uni-color-error: #ff4d4f;
+$uni-color-info: #1890ff;
+
+/* 中性色 */
+$uni-text-color: #333333;
+$uni-text-color-secondary: #666666;
+$uni-text-color-placeholder: #999999;
+$uni-text-color-disabled: #cccccc;
+$uni-bg-color: #f5f7fa;
+$uni-bg-color-white: #ffffff;
+$uni-bg-color-grey: #f0f0f0;
+$uni-border-color: #e8e8e8;
+$uni-border-color-light: #f0f0f0;
+
+/* 消息颜色 */
+$msg-user-bg: #4A90D9;
+$msg-user-text: #ffffff;
+$msg-ai-bg: #ffffff;
+$msg-ai-text: #333333;
+$msg-ai-border: #e8e8e8;
+
+/* 间距 */
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-md: 24rpx;
+$spacing-lg: 32rpx;
+$spacing-xl: 48rpx;
+
+/* 字体大小 */
+$font-size-xs: 22rpx;
+$font-size-sm: 26rpx;
+$font-size-base: 28rpx;
+$font-size-lg: 32rpx;
+$font-size-xl: 36rpx;
+$font-size-xxl: 44rpx;
+
+/* 圆角 */
+$border-radius-sm: 8rpx;
+$border-radius-base: 12rpx;
+$border-radius-lg: 16rpx;
+$border-radius-xl: 24rpx;
+$border-radius-round: 50%;
+
+/* 阴影 */
+$shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.06);
+$shadow-base: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 8rpx 32rpx rgba(0, 0, 0, 0.12);
+
+/* 侧边栏宽度 */
+$sidebar-width: 280rpx;
+
+/* 导航栏高度 */
+$nav-bar-height: 88rpx;
+$status-bar-height: var(--status-bar-height);
+
+/* 动画 */
+$transition-fast: 0.2s ease;
+$transition-base: 0.3s ease;
+$transition-slow: 0.5s ease;

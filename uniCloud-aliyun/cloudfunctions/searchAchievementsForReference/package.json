@@ -1,0 +1,6 @@
+{
+  "name": "searchAchievementsForReference",
+  "version": "1.0.0",
+  "description": "搜索成果用于@引用",
+  "main": "index.js"
+}

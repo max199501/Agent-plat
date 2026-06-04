@@ -1,0 +1,33 @@
+{
+  "name": "ai-agent-platform",
+  "version": "1.0.0",
+  "description": "个人知识管理型多AI Agent平台",
+  "scripts": {
+    "dev:h5": "uni dev:h5",
+    "build:h5": "uni build:h5",
+    "dev:mp-weixin": "uni dev:mp-weixin",
+    "build:mp-weixin": "uni build:mp-weixin",
+    "dev:app": "uni dev:app",
+    "build:app": "uni build:app",
+    "icons": "node scripts/generate-icons.mjs",
+    "postinstall": "node scripts/generate-icons.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.3.4",
+    "@capacitor/cli": "^8.3.4",
+    "@capacitor/core": "^8.3.4",
+    "@dcloudio/uni-app": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/uni-cloud": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/uni-stat": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/uni-ui": "^1.5.12",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-app-plus": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/uni-cli-shared": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/uni-h5": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-alpha-5010220260529001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-alpha-5010220260529001",
+    "sharp": "^0.34.5"
+  }
+}

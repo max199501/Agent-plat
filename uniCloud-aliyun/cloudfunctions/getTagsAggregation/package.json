@@ -1,0 +1,6 @@
+{
+  "name": "getTagsAggregation",
+  "version": "1.0.0",
+  "description": "聚合用户成果标签",
+  "main": "index.js"
+}

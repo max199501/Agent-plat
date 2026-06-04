@@ -1,0 +1,6 @@
+{
+  "name": "getMessages",
+  "version": "1.0.0",
+  "description": "获取对话消息",
+  "main": "index.js"
+}

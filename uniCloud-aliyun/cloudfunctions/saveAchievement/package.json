@@ -1,0 +1,6 @@
+{
+  "name": "saveAchievement",
+  "version": "1.0.0",
+  "description": "保存成果到成果库",
+  "main": "index.js"
+}

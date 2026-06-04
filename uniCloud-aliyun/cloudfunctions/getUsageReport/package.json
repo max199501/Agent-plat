@@ -1,0 +1,6 @@
+{
+  "name": "getUsageReport",
+  "version": "1.0.0",
+  "description": "生成API使用报告",
+  "main": "index.js"
+}

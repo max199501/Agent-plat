@@ -1,0 +1,6 @@
+{
+  "name": "deleteAchievement",
+  "version": "1.0.0",
+  "description": "软删除成果",
+  "main": "index.js"
+}

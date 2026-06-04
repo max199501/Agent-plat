@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>生成PWA图标</title></head>
+<body style="font-family:sans-serif;padding:40px;background:#f5f7fa;">
+<h2>AI Agent平台 - PWA图标生成器</h2>
+<p>点击下方按钮生成图标，保存到 <code>static/</code> 目录</p>
+<div id="preview" style="display:flex;gap:20px;flex-wrap:wrap;margin:20px 0;"></div>
+<button onclick="generateAll()" style="padding:12px 32px;background:#4A90D9;color:#fff;border:none;border-radius:8px;font-size:16px;cursor:pointer;">📦 生成并下载全部图标</button>
+
+<script>
+function generateIcon(size, label) {
+  const c = document.createElement('canvas');
+  c.width = size; c.height = size;
+  const ctx = c.getContext('2d');
+  
+  // 背景渐变
+  const grad = ctx.createLinearGradient(0,0,size,size);
+  grad.addColorStop(0, '#4A90D9');
+  grad.addColorStop(1, '#357ABD');
+  ctx.fillStyle = grad;
+  ctx.beginPath();
+  ctx.roundRect(0, 0, size, size, size*0.2);
+  ctx.fill();
+  
+  // 大脑emoji
+  ctx.font = `${size*0.5}px serif`;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillStyle = '#fff';
+  ctx.fillText('🧠', size/2, size/2);
+  
+  const div = document.getElementById('preview');
+  const card = document.createElement('div');
+  card.style.cssText = 'text-align:center;background:#fff;padding:12px;border-radius:8px;';
+  card.innerHTML = `<canvas id="${label}" width="${size}" height="${size}"></canvas><br><small>${size}x${size}</small>`;
+  div.appendChild(card);
+  
+  const dest = document.getElementById(label);
+  dest.getContext('2d').drawImage(c, 0, 0);
+  return c;
+}
+
+function download(canvas, name) {
+  const link = document.createElement('a');
+  link.download = name;
+  link.href = canvas.toDataURL('image/png');
+  link.click();
+}
+
+function generateAll() {
+  const icons = [
+    [192, 'icon-192.png'],
+    [512, 'icon-512.png']
+  ];
+  icons.forEach(([size, name], i) => {
+    const c = generateIcon(size, 'tmp_' + i);
+    setTimeout(() => download(c, name), i * 500);
+  });
+}
+
+// Polyfill for roundRect
+if (!CanvasRenderingContext2D.prototype.roundRect) {
+  CanvasRenderingContext2D.prototype.roundRect = function(x,y,w,h,r) {
+    this.moveTo(x+r, y);
+    this.arcTo(x+w, y, x+w, y+h, r);
+    this.arcTo(x+w, y+h, x, y+h, r);
+    this.arcTo(x, y+h, x, y, r);
+    this.arcTo(x, y, x+w, y, r);
+  };
+}
+
+// 初始生成预览
+generateIcon(192, 'preview192');
+generateIcon(512, 'preview512');
+</script>
+</body>
+</html>

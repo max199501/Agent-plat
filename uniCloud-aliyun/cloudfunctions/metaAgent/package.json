@@ -1,0 +1,6 @@
+{
+  "name": "metaAgent",
+  "version": "1.0.0",
+  "description": "总智能体处理函数",
+  "main": "index.js"
+}
